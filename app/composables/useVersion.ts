@@ -1,4 +1,4 @@
-import type { Version } from "~/types/misc/version";
+import type { Version } from "~/types/utils/version";
 
 const VERSION = "0.0.0-alpha" as const;
 
